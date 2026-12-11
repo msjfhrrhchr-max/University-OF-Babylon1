@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | University Service Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">U<span>Portal</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a class="active" href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">ONLINE REQUEST</p>
+        <h1>Student Registration</h1>
+        <p>Enter your information in the form below.</p>
+      </div>
+    </section>
+
+    <section class="container form-section">
+      <form id="registrationForm">
+        <h2>Registration Form</h2>
+        <p class="form-intro">All fields marked with * are required.</p>
+
+        <label for="fullName">Full Name *</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+        <label for="department">Department *</label>
+        <select id="department" name="department" required>
+          <option value="">Choose your department</option>
+          <option>Cyber Security</option>
+          <option>Computer Science</option>
+          <option>Computer Engineering</option>
+          <option>Artificial Intelligence</option>
+        </select>
+
+        <fieldset>
+          <legend>Study Type *</legend>
+          <label class="choice"><input type="radio" name="studyType" value="Morning" required> Morning</label>
+          <label class="choice"><input type="radio" name="studyType" value="Evening"> Evening</label>
+        </fieldset>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your request here"></textarea>
+
+        <button class="button submit-button" type="submit">Submit Request</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="container">University Service Portal <span>© 2026</span></div></footer>
+</body>
+</html>
