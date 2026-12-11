@@ -1,411 +1,51 @@
-* {
-  box-sizing: border-box;
-}
-
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  color: #203044;
-  background: #f6f8fb;
-  line-height: 1.6;
+    margin: 0;
+    font-family: Arial;
+    background: #f6f8fb;
+    color: #203044;
 }
 
 .container {
-  width:  min(1100px, 90%);
-  margin: 0 auto;
-}
-
-.site-header {
-  background: #ffffff;
-  border-bottom: 1px solid #e5eaf0;
-}
-
-.nav-wrap {
-  min-height: 72px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-
-.logo {
-  color: #183b63;
-  text-decoration: none;
-  font-size: 25px;
-  font-weight: bold;
-}
-
-.logo span {
-  color: #159b91;
+    width: 90%;
+    margin: auto;
 }
 
 nav {
-  display: flex;
-  gap: 26px;
-}
-
-nav a {
-  color: #526276;
-  text-decoration: none;
-  font-weight: bold;
-  padding: 8px 0;
-}
-
-nav a:hover,
-nav a.active {
-  color: #159b91;
-}
-
-.hero {
-  background: #eaf3f6;
-  padding: 75px 0;
-}
-
-.hero-content {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 45px;
-}
-
-.hero-content > div:first-child {
-  max-width: 610px;
-}
-
-.eyebrow {
-  color: #159b91;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 2px;
+    display: flex;
+    gap: 20px;
 }
 
 h1 {
-  color: #183b63;
-  font-size: 42px;
-  line-height: 1.2;
-  margin: 10px 0 18px;
-}
-
-.hero-text {
-  color: #617184;
-  font-size: 17px;
-  margin-bottom: 28px;
+    color: blue;
+    font-size: 30px;
 }
 
 .button {
-  display: inline-block;
-  background: #159b91;
-  color: white;
-  text-decoration: none;
-  border: 0;
-  border-radius: 6px;
-  padding: 12px 22px;
-  font-size: 15px;
-  font-weight: bold;
-  cursor: pointer;
+    background: green;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
 }
 
-.button:hover {
-  background: #117e77;
-}
-
-.hero-card {
-  width: 290px;
-  min-width: 250px;
-  padding: 28px;
-  background: white;
-  border-radius: 12px;
-  text-align: center;
-  box-shadow: 0 12px 30px rgba(24, 59, 99, 0.08);
-}
-
-.round-icon {
-  width: 65px;
-  height: 65px;
-  margin: 0 auto 14px;
-  display: grid;
-  place-items: center;
-  background: #e0f5f1;
-  color: #159b91;
-  border-radius: 50%;
-  font-size: 30px;
-  font-weight: bold;
-}
-
-.hero-card h2 {
-  color: #183b63;
-  margin: 5px 0;
-}
-
-.hero-card p {
-  color: #738195;
-  margin: 5px 0;
-}
-
-.hero-card .small-note {
-  font-size: 13px;
-}
-
-.mini-line {
-  height: 3px;
-  width: 55px;
-  background: #159b91;
-  margin: 18px auto;
-}
-
-.section {
-  padding-top: 65px;
-  padding-bottom: 70px;
-}
-
-.section-heading {
-  text-align: center;
-  max-width: 650px;
-  margin: 0 auto 35px;
-}
-
-.section-heading h2,
-.notice h2 {
-  color: #183b63;
-  font-size: 30px;
-  margin: 5px 0 10px;
-}
-
-.section-heading p {
-  color: #718094;
+.card {
+    background: white;
+    padding: 20px;
+    border: 1px solid gray;
 }
 
 .card-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
-.info-card {
-  background: white;
-  padding: 26px;
-  border: 1px solid #e8edf2;
-  border-radius: 10px;
-}
-
-.card-icon,
-.service-number {
-  color: #159b91;
-  font-size: 18px;
-  font-weight: bold;
-}
-
-.info-card h3 {
-  color: #183b63;
-  margin-bottom: 8px;
-}
-
-.info-card p,
-.service-row p {
-  color: #718094;
-}
-
-.info-card a {
-  color: #159b91;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.notice {
-  background: #183b63;
-  padding: 35px 0;
-}
-
-.notice-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-
-.notice h2,
-.notice p {
-  color: white;
-}
-
-.notice .eyebrow {
-  color: #76d7ca;
-}
-
-.button-light {
-  background: white;
-  color: #183b63;
-}
-
-.page-banner {
-  background: #eaf3f6;
-  padding: 48px 0;
-}
-
-.page-banner h1 {
-  margin-bottom: 8px;
-}
-
-.page-banner p:last-child {
-  color: #718094;
-}
-
-.service-list {
-  max-width: 850px;
-  margin: auto;
-}
-
-.service-row {
-  display: flex;
-  gap: 25px;
-  padding: 22px 25px;
-  margin-bottom: 15px;
-  background: white;
-  border: 1px solid #e8edf2;
-  border-radius: 9px;
-}
-
-.service-row h2 {
-  color: #183b63;
-  font-size: 20px;
-  margin: 0;
-}
-
-.service-row p {
-  margin: 5px 0 0;
-}
-
-.service-number {
-  padding-top: 2px;
-}
-
-.center-action {
-  text-align: center;
-  margin-top: 30px;
-}
-
-.form-section {
-  padding-top: 45px;
-  padding-bottom: 70px;
-}
-
-form {
-  max-width: 620px;
-  margin: 0 auto;
-  background: white;
-  padding: 32px;
-  border: 1px solid #e8edf2;
-  border-radius: 10px;
-  box-shadow: 0 10px 25px rgba(24, 59, 99, 0.05);
-}
-
-form h2 {
-  color: #183b63;
-  margin: 0;
-}
-
-.form-intro {
-  color: #718094;
-  margin-top: 5px;
-  margin-bottom: 25px;
-}
-
-form > label,
-legend {
-  display: block;
-  color: #34465b;
-  font-weight: bold;
-  margin: 15px 0 7px;
-}
-
-input[type="text"],
-input[type="email"],
-select,
-textarea {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #ccd6e0;
-  border-radius: 5px;
-  font: inherit;
-  background: white;
-}
-
-input:focus,
-select:focus,
-textarea:focus {
-  outline: 2px solid #b4e6df;
-  border-color: #159b91;
-}
-
-fieldset {
-  border: 0;
-  padding: 0;
-  margin: 10px 0;
-}
-
-.choice {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  margin-right: 20px;
-  color: #526276;
-}
-
-.submit-button {
-  margin-top: 18px;
-}
-
-.form-message {
-  color: #117e77;
-  font-weight: bold;
-  margin-bottom: 0;
-}
-
-footer {
-  background: #102b49;
-  color: #dce6ef;
-  padding: 18px 0;
-  font-size: 14px;
-}
-
-footer span {
-  float: right;
+input {
+    padding: 10px;
+    width: 100%;
 }
 
 @media (max-width: 700px) {
-  .nav-wrap,
-  .hero-content,
-  .notice-inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .nav-wrap {
-    padding: 15px 0;
-  }
-
-  nav {
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-
-  h1 {
-    font-size: 34px;
-  }
-
-  .hero-card {
-    width: 100%;
-  }
-
-  .card-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .notice-inner {
-    gap: 10px;
-  }
-
-  form {
-    padding: 22px;
-  }
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
 }
